@@ -2,7 +2,7 @@
 
 Projeto desenvolvido para a disciplina de Desenvolvimento de Sistemas.
 
-O objetivo da atividade é criar uma página WEB contendo informações e imagens sobre atrativos turísticos da cidade onde o aluno mora.
+O objetivo da atividade é criar uma página WEB contendo informações e imagens sobre atrativos turísticos da cidade de sorocaba.
 
 ## Cidade escolhida
 
